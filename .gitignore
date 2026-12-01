@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+data/
+
+# Runtime logs
+logs/
+
+# Temporary patch files
+metric-layer-complete.diff
+metric-layer-final.diff
+
+# SQLite database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3

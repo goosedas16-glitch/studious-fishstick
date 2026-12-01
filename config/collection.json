@@ -1,0 +1,45 @@
+{
+  "market_data_provider": "solana_tracker",
+  "market_features": {
+    "abnormal_price_jump_5m_threshold_pct": 50.0,
+    "flat_window_minutes": 15.0,
+    "flat_window_max_gap_minutes": 5.0,
+    "flat_range_threshold_pct": 0.1,
+    "window_max_gap_minutes": {
+      "m1": 0.25,
+      "m5": 2.5,
+      "h1": 10.0,
+      "h6": 30.0,
+      "h24": 120.0
+    }
+  },
+  "callout_timing": {
+    "enabled": true,
+    "max_market_data_age_seconds": 180,
+    "minimum_pool_age_seconds": 0,
+    "near_eligibility_market_cap_ratio": 0.75,
+    "volatile_m5_price_change_pct": 10.0,
+    "accelerated_observation_interval_seconds": 15,
+    "pre_pool_observation_interval_seconds": 15,
+    "pre_pool_observation_window_seconds": 3600,
+    "timing_hold_max_minutes": 30,
+    "timing_hold_observation_interval_seconds": 15,
+    "maximum_per_pass": 1500,
+    "below_market_cap_dormancy": {
+      "enabled": false,
+      "market_cap_usd": 0,
+      "freshness_seconds": 180
+    },
+    "snapshot_retention": {
+      "enabled": true,
+      "retain_days": 30,
+      "batch_size": 100
+    }
+  },
+  "kol_wallet_tracker": {
+    "enabled": false
+  },
+  "security": {
+    "minimum_observation_interval_minutes": 10
+  }
+}
